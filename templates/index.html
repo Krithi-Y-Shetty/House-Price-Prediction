@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>House Price Prediction</title>
+    <link rel="stylesheet" href="../static/css/styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>House Price Prediction</h1>
+        <form id="predictForm">
+            <label for="area_type">Area Type:</label>
+            <input type="text" id="area_type" placeholder="e.g., Super built-up Area" required>
+
+            <label for="availability">Availability:</label>
+            <input type="text" id="availability" placeholder="e.g., Ready To Move" required>
+
+            <label for="location">Location:</label>
+            <input type="text" id="location" placeholder="e.g., Whitefield" required>
+
+            <label for="size">Size (Number of Bed Rooms):</label>
+            <input type="text" id="size" placeholder="e.g., 3 BHK" required>
+
+            <label for="society">Society:</label>
+            <input type="text" id="society" placeholder="e.g., Society Name" required>
+
+            <label for="total_sqft">Total Square Feet:</label>
+            <input type="number" id="total_sqft" required>
+
+            <label for="bath">Number of Baths:</label>
+            <input type="number" id="bath" required>
+
+            <label for="balcony">Number of Balconies:</label>
+            <input type="number" id="balcony" required>
+
+            <button type="submit">Get Price Prediction</button>
+        </form>
+
+        <div id="result" class="result">
+            <!-- Prediction result will be displayed here -->
+        </div>
+    </div>
+
+    <script src="../static/js/script.js"></script>
+</body>
+</html>
